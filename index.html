@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz de Desenvolvimento Web</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main id="quiz-container">
+        <h1 id="question-counter">Quiz: 0 de 5</h1>
+        
+        <section id="question-area">
+            <h2 id="question-text">Clique em "Iniciar Quiz" para começar.</h2>
+            
+            <div id="options-container">
+                </div>
+
+            <button id="next-button">Iniciar Quiz</button>
+        </section>
+
+        <div id="result-modal" class="hidden">
+            <div id="modal-content">
+                <h3>Resultado do Quiz</h3>
+                <p>Seu score: <span id="final-score">0</span>/5</p>
+                <p id="performance-message"></p>
+                <button id="restart-button">Tentar Novamente</button>
+            </div>
+        </div>
+
+    </main>
+    
+    <script src="script.js"></script>
+</body>
+</html>
